@@ -6,6 +6,7 @@ In this project I will characterize the genetic differences that underlie diverg
 
 **Analyses and time frame**
 
+
 **Data and organization**
 
 A subset of the bat-genome will be used since the whole genome is to big to run analyses in realistic time. 
