@@ -16,7 +16,7 @@ In this project I will characterize the genetic differences that underlie diverg
 | 6. Assembly quality assessment | MUMmerplot | <5 min | 2 cores | 24/4| 
 | 7. Structural and functional annotation | Maker2 | First round ~ 3,5 h Following rounds ~30-60 min | 4 cores | 25/4| 
 | 8. Differential expression analyses | Htseq | <5 min | 1 cores | 7/5 | 
-| 8. Differential expression analyses | - | - | - | 7/5 |
+| 9. Differential expression analyses | - | - | - | 7/5 |
 
 **Data and organization**
 
