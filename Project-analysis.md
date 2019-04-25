@@ -1,12 +1,14 @@
-## # 01 Preprocessing: quality check
+## 01 Preprocessing: quality check
+FASTQC was used to check the quality of the wgs data, raw RNA data and trimmed RNA data. 
 
-## # 02 Preprocessing: trimming
+## 02 Preprocessing: trimming
+I used Trimmomatic to trim the raw RNA data. In Trimmomatic the parameters LEADING:17 TRAILING:17 was used. 
 
-## # 03 DNA assembly
+## 03 DNA assembly
+In this step SOAPdenovo was used to assemble the genome. 
 
-## # 04 Assembly evaluation
+## 04 Assembly evaluation
 
-## # 05 RNA assembly
+## 05 RNA assembly
 
-## # 06 Assembly evaluation
-
+## 06 Assembly evaluation
