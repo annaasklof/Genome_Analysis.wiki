@@ -10,6 +10,6 @@ In this step SOAPdenovo was used to assemble the genome. GapCloser was then used
 ## 04 Assembly evaluation
 
 ## 05 RNA assembly
-Trinity was used för the RNA assembly. 
+Trinity was used for the RNA assembly. 
 
 ## 06 Assembly evaluation
