@@ -19,6 +19,6 @@ grep '>' Trinity.fasta | wc -l
 
 ## 07 Annotation
 
-## 08
+## 08 Differential expression analyses
 
-## 09
+## 09 Biological interpretation
